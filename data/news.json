@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-13",
   "status": "ok",
   "items": [
+    {
+      "title": "Angel Novalez Picked To Be Chicago’s Next Police Superintendent",
+      "link": "https://blockclubchicago.org/2026/12/12/angel-novalez-picked-to-be-chicagos-next-police-superintendent/",
+      "pubDate": "2026-12-12 23:35:00",
+      "description": "Novalez, a 26-year department veteran who serves as chief of community policing, will succeed retired Supt. Larry Snelling if City Council approves the mayor's selection.",
+      "thumbnail": ""
+    },
     {
       "title": "Rideshare Tax Would Rise 42 Cents Per Trip Under Mayor Johnson’s Plan To Swap Out Head Tax",
       "link": "https://blockclubchicago.org/2026/12/11/rideshare-tax-would-rise-42-cents-per-trip-under-mayor-johnsons-plan-to-swap-out-head-tax/",
@@ -49,13 +56,6 @@
       "link": "https://blockclubchicago.org/2026/12/11/mom-in-school-pickup-line-among-wounded-in-deadly-south-shore-mass-shooting-i-was-so-scared/",
       "pubDate": "2026-12-11 14:22:00",
       "description": "Two people were killed in a shooting that spilled scores of shell casings. Among the survivors was a mother waiting for her daughter to leave school.",
-      "thumbnail": ""
-    },
-    {
-      "title": "CTA Will Test New Gates To Stop Growing Number Of Fare Evaders",
-      "link": "https://blockclubchicago.org/2026/12/11/cta-will-test-new-gates-to-stop-growing-number-of-fare-evaders/",
-      "pubDate": "2026-12-11 13:51:00",
-      "description": "As fare evasion has recently spiked across the CTA, a pilot program will aim to test new fare gate systems at up to 10 stations in 2027.",
       "thumbnail": ""
     }
   ]
