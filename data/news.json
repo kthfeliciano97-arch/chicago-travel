@@ -1,5 +1,62 @@
 {
-  "fetchedAt": "2026-12-29",
-  "status": "error",
-  "items": []
+  "fetchedAt": "2026-12-30",
+  "status": "ok",
+  "items": [
+    {
+      "title": "A Guide From Mothers On Navigating Grief After Gun Violence",
+      "link": "https://blockclubchicago.org/2026/12/30/a-guide-from-mothers-on-navigating-grief-after-gun-violence/",
+      "pubDate": "2026-12-30 14:55:00",
+      "description": "Michelle Bell, Cynthia “KeKe” Freeman, and Oresa Napper-Williams share their insights and advice on healing after losing a loved one to a shooting — and how others can help.",
+      "thumbnail": ""
+    },
+    {
+      "title": "After Closing On Mag Mile, Colores Mexicanos Reopens In Pilsen",
+      "link": "https://blockclubchicago.org/2026/12/30/after-closing-on-mag-mile-colores-mexicanos-reopens-in-pilsen-were-bringing-the-best-of-mexico/",
+      "pubDate": "2026-12-30 14:54:14",
+      "description": "The store owners have brought their Mexican crafts, decor and artisanal products to 18th Street, fulfilling a long-held dream to be based in the neighborhood.",
+      "thumbnail": ""
+    },
+    {
+      "title": "Artist Aims To Stop AI ‘Slop’ With Faux Violation Stickers — And They’re Taking Off",
+      "link": "https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/",
+      "pubDate": "2026-12-30 14:45:00",
+      "description": "Prolific Logan Square artist Derek Erdman created anti-AI stickers that people are slapping on businesses around the world.",
+      "thumbnail": ""
+    },
+    {
+      "title": "Chicago Narrowly Avoided A Government Shutdown, But Is Anyone Happy With The Budget?",
+      "link": "https://blockclubchicago.org/2026/12/30/chicago-narrowly-avoided-a-government-shutdown-but-is-anyone-happy-with-the-budget/",
+      "pubDate": "2026-12-30 14:25:00",
+      "description": "On Tuesday, the City Council  passed a budget hated by the mayor, progressives, government watchdog groups and seemingly everyone who showed up to protest at City Hall. Its supporters say it's better than a government shutdown.",
+      "thumbnail": ""
+    },
+    {
+      "title": "Family Of Man Killed In Altgeld Gardens Fundraising For Funeral Expenses",
+      "link": "https://blockclubchicago.org/2026/12/30/family-of-27-year-old-man-killed-in-altgeld-gardens-fundraising-for-funeral-expenses/",
+      "pubDate": "2026-12-30 13:57:47",
+      "description": "Karon Stampley — a “gentle giant” to his loved ones — was packing his bags to spend Christmas with family in Indiana when he was shot and killed, his sister said.",
+      "thumbnail": ""
+    },
+    {
+      "title": "Off Color Brewing Moving ‘Mousetrap’ Taproom To Ravenswood’s Malt Row",
+      "link": "https://blockclubchicago.org/2026/12/29/off-color-brewing-moving-its-mousetrap-taproom-to-ravenswoods-malt-row/",
+      "pubDate": "2026-12-29 23:30:22",
+      "description": "Known for its \"Beer For\" series and delicate wild ales, Off Color is relocating to the former Cultivate by Forbidden Root brewpub in April.",
+      "thumbnail": ""
+    },
+    {
+      "title": "City Council Passes Budget After Weeks Of Political Infighting And Public Outcry",
+      "link": "https://blockclubchicago.org/2026/12/29/chicago-aldermen-pass-budget-after-weeks-of-political-infighting-and-public-outcry/",
+      "pubDate": "2026-12-29 21:04:54",
+      "description": "City Council passed the budget with only hours to spare to avert a government shutdown. The budget includes tax hikes on alcohol, sports betting and some rideshare trips.",
+      "thumbnail": ""
+    },
+    {
+      "title": "Aldermen Propose Budget Compromise Just Hours Before Potential Government Shutdown",
+      "link": "https://blockclubchicago.org/2026/12/29/aldermen-propose-budget-compromise-just-hours-before-potential-government-shutdown/",
+      "pubDate": "2026-12-29 15:18:25",
+      "description": "The proposed budget would avoid cuts to library and Animal Control funding while directing an additional $15.5 million to homelessness services.",
+      "thumbnail": ""
+    }
+  ]
 }
